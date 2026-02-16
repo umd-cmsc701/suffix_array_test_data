@@ -1,4 +1,4 @@
-# Test input and output data for CMSC701 Assignment 0
+# Test input and output data for CMSC701 Assignment 1
 
 The output `sars_cov2_sa_64.stat` in `test_output` was made by running `inspectsa` on the suffix array of the test genome with a sampling factor of `64`.
 
